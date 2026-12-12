@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-11 17:49:00 UTC",
+  "generated_at": "2026-12-12 09:16:15 UTC",
   "source": "vpngate.net/api/iphone",
   "worker": "https://ak-check.class-40b.workers.dev/check?sstp=vpn:vpn@",
-  "raw_nodes": 95,
+  "raw_nodes": 97,
   "sstp_nodes": 85,
   "extra_nodes": 0,
   "checked": 85,
-  "success": 30,
-  "available": 47,
+  "success": 49,
+  "available": 65,
   "types": {
-    "sstp": 47,
+    "sstp": 65,
     "https": 0,
     "turn": 0
   },
   "classes": {
-    "residential": 29,
-    "commercial": 18,
+    "residential": 48,
+    "commercial": 17,
     "unknown": 0
   },
   "countries": [
     {
       "code": "JP",
       "zh": "日本",
-      "count": 17
+      "count": 23
     },
     {
       "code": "KR",
       "zh": "韩国",
-      "count": 6
+      "count": 20
     },
     {
       "code": "RU",
@@ -35,13 +35,18 @@
       "count": 3
     },
     {
-      "code": "VN",
-      "zh": "越南",
-      "count": 3
+      "code": "CA",
+      "zh": "加拿大",
+      "count": 1
     },
     {
-      "code": "RO",
-      "zh": "罗马尼亚",
+      "code": "HR",
+      "zh": "克罗地亚",
+      "count": 1
+    },
+    {
+      "code": "VN",
+      "zh": "越南",
       "count": 1
     }
   ]
